@@ -1,0 +1,7 @@
+{
+  "name": "EnglishFlow",
+  "description": "Aplikasi pembelajaran Bahasa Inggris interaktif dari tingkat pemula hingga mahir (Bahasa Indonesia → Bahasa Inggris).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
